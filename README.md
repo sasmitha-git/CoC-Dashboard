@@ -1,6 +1,6 @@
 # CoC Dashboard — Backend
 
-> A Clash of Clans analytics platform built with Spring Boot, fronted by WSO2 API Manager as an enterprise API gateway.
+> A Clash of Clans analytics platform built with Spring Boot, fronted by WSO2 API Manager as an  enterprise API gateway.
 
 ---
 
